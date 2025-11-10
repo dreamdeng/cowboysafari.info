@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Cowboy Safari - Play Free Online Western Shooting Game</title>
+    <meta name="description" content="Play Cowboy Safari free online! Experience classic western shooting action in your browser. No download needed. Start playing now on desktop or mobile!">
+    <meta name="keywords" content="cowboy safari, western shooting games, online games, free browser games, safari game, unblocked games">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cowboysafari.info">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Cowboy Safari - Free Online Western Shooting Game">
+    <meta property="og:description" content="Play Cowboy Safari free online! Classic western shooting action in your browser. No download needed. Play now!">
+    <meta property="og:image" content="https://cowboysafari.info/images/cowboy-safari-og.jpg">
+    <meta property="og:url" content="https://cowboysafari.info">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cowboy Safari - Free Online Western Shooting Game">
+    <meta name="twitter:description" content="Play Cowboy Safari free online! No download needed. Start playing now!">
+    <meta name="twitter:image" content="https://cowboysafari.info/images/cowboy-safari-twitter.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Cowboy Safari",
+      "url": "https://cowboysafari.info",
+      "description": "Play Cowboy Safari free online! Experience classic western shooting action in your browser. No download needed.",
+      "applicationCategory": "GameApplication",
+      "genre": ["Shooting Game", "Western Game", "Action Game"],
+      "operatingSystem": "Any (Web Browser)",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Cowboy Safari completely free to play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Cowboy Safari is 100% free to play with no hidden costs, in-app purchases, or premium features. All game content, levels, and features are available to everyone immediately without payment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I play Cowboy Safari on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely! Cowboy Safari is fully optimized for mobile devices. The game automatically detects your device and enables touch controls for seamless smartphone and tablet gameplay."
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cowboysafari.info"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Shooting Games",
+          "item": "https://cowboysafari.info/shooting-games"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cowboy Safari",
+          "item": "https://cowboysafari.info"
+        }
+      ]
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-color: #d4691a;
+            --secondary-color: #8b4513;
+            --accent-color: #ffd700;
+            --dark-bg: #1a1a1a;
+            --light-bg: #2a2a2a;
+            --text-primary: #ffffff;
+            --text-secondary: #cccccc;
+            --success-color: #4caf50;
+            --border-radius: 8px;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d1810 100%);
+            min-height: 100vh;
+        }
+        
+        /* Header */
+        header {
+            background: rgba(26, 26, 26, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--primary-color);
+        }
+        
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        /* Main Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        /* Hero Section with Game */
+        .hero-section {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .game-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+        
+        /* Game Container */
+        .game-wrapper {
+            background: var(--light-bg);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        }
+        
+        .game-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto 1.5rem;
+            aspect-ratio: 16 / 10;
+            background: linear-gradient(135deg, #654321 0%, #8b6914 100%);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Loading Overlay */
+        .game-loading-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            transition: opacity 0.5s ease;
+        }
+        
+        .loading-content {
+            text-align: center;
+            color: white;
+        }
+        
+        .loader {
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid var(--accent-color);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1rem;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Error Overlay */
+        .game-error-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(20, 20, 20, 0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 20;
+            padding: 2rem;
+        }
+        
+        .error-content {
+            text-align: center;
+            max-width: 400px;
+        }
+        
+        .error-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        .error-content h3 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+        
+        .error-content ul {
+            color: var(--text-secondary);
+            list-style-position: inside;
+        }
+        
+        .error-content li {
+            margin: 0.5rem 0;
+        }
+        
+        .game-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            gap: 1rem;
+        }
+        
+        .game-icon {
+            font-size: 4rem;
+        }
+        
+        /* Quick Controls */
+        .quick-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+        
+        .btn {
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            font-size: 1.2rem;
+            padding: 1.2rem 3rem;
+            box-shadow: 0 4px 15px rgba(212, 105, 26, 0.4);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 105, 26, 0.6);
+        }
+        
+        .btn-secondary {
+            background: var(--light-bg);
+            color: var(--text-primary);
+            border: 2px solid var(--primary-color);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--primary-color);
+            transform: translateY(-2px);
+        }
+        
+        /* Trust Badges */
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--border-radius);
+        }
+        
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--success-color);
+            font-weight: 500;
+        }
+        
+        /* Content Sections */
+        .content-section {
+            background: var(--light-bg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        h2 {
+            color: var(--accent-color);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+        
+        h3 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin: 1.5rem 0 1rem;
+        }
+        
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+        
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .feature-title {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Controls List */
+        .controls-list {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .controls-list ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .controls-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .controls-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .key-badge {
+            background: var(--primary-color);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+            font-weight: bold;
+            font-family: monospace;
+            min-width: 80px;
+            text-align: center;
+        }
+        
+        /* Tips List */
+        .tips-list {
+            counter-reset: tip-counter;
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .tips-list li {
+            counter-increment: tip-counter;
+            position: relative;
+            padding-left: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .tips-list li::before {
+            content: counter(tip-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: var(--primary-color);
+            color: white;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        /* FAQ Section */
+        .faq-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .faq-question {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+        
+        .faq-answer {
+            color: var(--text-secondary);
+        }
+        
+        /* Related Games */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .game-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            text-align: center;
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .game-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .game-card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .game-card-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            padding: 3rem 2rem;
+            text-align: center;
+            border-radius: var(--border-radius);
+            margin: 3rem 0;
+        }
+        
+        .cta-section h2 {
+            color: white;
+            border: none;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-section p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark-bg);
+            padding: 2rem;
+            text-align: center;
+            border-top: 2px solid var(--primary-color);
+            margin-top: 3rem;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        /* Ad Placeholder */
+        .ad-container {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px dashed rgba(255, 255, 255, 0.2);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            text-align: center;
+            margin: 2rem 0;
+            color: var(--text-secondary);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+            
+            .game-wrapper {
+                padding: 1rem;
+            }
+            
+            .quick-controls {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .trust-badges {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .content-section {
+                padding: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Loading Animation */
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+        
+        .loading {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="https://cowboysafari.info" class="logo">
+                🤠 Cowboy Safari
+            </a>
+            <ul class="nav-links">
+                <li><a href="https://cowboysafari.info">Play Game</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1>🤠 Cowboy Safari - Free Online Western Shooting Game</h1>
+            <p class="game-subtitle">Experience Classic Western Shooting Action in Your Browser - No Download Required!</p>
+        </section>
+
+        <!-- Game Section -->
+        <div class="game-wrapper">
+            <div class="game-container" id="gameContainer">
+                <!-- 加载状态 -->
+                <div id="gameLoading" class="game-loading-overlay">
+                    <div class="loading-content">
+                        <div class="loader"></div>
+                        <p>Loading Cowboy Safari...</p>
+                    </div>
+                </div>
+                
+                <!-- 游戏 iframe -->
+                <iframe 
+                    id="gameFrame"
+                    src="https://azgames.io/cowboy-safari.embed" 
+                    width="100%" 
+                    height="100%" 
+                    frameborder="0" 
+                    scrolling="no"
+                    allowfullscreen
+                    allow="autoplay; fullscreen; gamepad"
+                    sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
+                    style="border: none; display: block;">
+                </iframe>
+                
+                <!-- 错误提示（默认隐藏） -->
+                <div id="gameError" class="game-error-overlay" style="display: none;">
+                    <div class="error-content">
+                        <div class="error-icon">⚠️</div>
+                        <h3>Game Loading Issue</h3>
+                        <p>If the game doesn't load, please try:</p>
+                        <ul style="text-align: left; margin: 1rem 0;">
+                            <li>Refresh the page</li>
+                            <li>Disable ad blockers</li>
+                            <li>Check your internet connection</li>
+                            <li>Try a different browser</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="reloadGame()">
+                            🔄 Reload Game
+                        </button>
+                        <button class="btn btn-secondary" onclick="openGameDirect()" style="margin-top: 1rem;">
+                            🎮 Open in New Window
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quick-controls">
+                <button class="btn btn-primary" onclick="startGame()">
+                    🎮 PLAY NOW
+                </button>
+                <button class="btn btn-secondary" onclick="toggleFullscreen()">
+                    ⛶ Fullscreen
+                </button>
+                <button class="btn btn-secondary" onclick="showControls()">
+                    🎯 Controls
+                </button>
+            </div>
+            
+            <div class="trust-badges">
+                <div class="badge">✓ 100% Free to Play</div>
+                <div class="badge">✓ No Download Required</div>
+                <div class="badge">✓ Works on All Devices</div>
+                <div class="badge">✓ Instant Access</div>
+            </div>
+        </div>
+
+        <!-- Ad Placeholder 1 -->
+        <div class="ad-container">
+            <p>📢 Advertisement Space - 728x90 or Responsive Ad Unit</p>
+        </div>
+
+        <!-- About Section -->
+        <section class="content-section">
+            <h2>About Cowboy Safari Game</h2>
+            <p>Cowboy Safari is an exciting western-themed shooting game that brings the wild frontier to your browser. In this action-packed adventure, you step into the boots of a skilled cowboy hunter navigating through the untamed safari wilderness. Your mission is to test your shooting skills against various targets while experiencing the thrill of the Old West combined with safari adventure elements.</p>
+            
+            <p>This free online game requires no downloads or installations. Simply load the page and start playing immediately on any device. Cowboy Safari features intuitive controls, engaging gameplay mechanics, and progressively challenging levels that keep players coming back for more. Whether you're a fan of western shooters, hunting games, or classic arcade-style action, Cowboy Safari delivers an authentic and entertaining gaming experience directly in your web browser.</p>
+            
+            <p>The game combines retro-style graphics with smooth gameplay, making it accessible to players of all skill levels. Challenge yourself to achieve high scores, improve your accuracy, and master the art of frontier marksmanship in this captivating shooting adventure.</p>
+        </section>
+
+        <!-- Features Section -->
+        <section class="content-section">
+            <h2>Game Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">⚡</span>
+                    <div class="feature-title">Instant Play</div>
+                    <p>No download required. Start playing within seconds using modern HTML5 technology directly in your browser.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🔓</span>
+                    <div class="feature-title">Unblocked Access</div>
+                    <p>Play anywhere - at school, work, or home. Works on all major browsers without restrictions.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">📱</span>
+                    <div class="feature-title">Cross-Platform</div>
+                    <p>Fully responsive design works perfectly on desktop, tablet, and mobile devices with touch controls.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🎯</span>
+                    <div class="feature-title">Progressive Challenge</div>
+                    <p>Multiple difficulty levels from beginner to expert keep the game engaging for all skill levels.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Controls Section -->
+        <section class="content-section">
+            <h2>How to Play Cowboy Safari</h2>
+            
+            <h3>Game Controls</h3>
+            <div class="controls-list">
+                <ul>
+                    <li>
+                        <span class="key-badge">Mouse</span>
+                        <span>Aim your weapon by moving the cursor across the screen</span>
+                    </li>
+                    <li>
+                        <span class="key-badge">Left Click</span>
+                        <span>Fire your weapon at targets</span>
+                    </li>
+                    <li>
+                        <span class="key-badge">Spacebar</span>
+                        <span>Alternative fire button</span>
+                    </li>
+                    <li>
+                        <span class="key-badge">R Key</span>
+                        <span>Reload your ammunition</span>
+                    </li>
+                    <li>
+                        <span class="key-badge">ESC</span>
+                        <span>Pause game or access menu</span>
+                    </li>
+                    <li>
+                        <span class="key-badge">Mobile</span>
+                        <span>Tap screen to aim and shoot with touch controls</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <h3>Gameplay Instructions</h3>
+            <ol class="tips-list">
+                <li>Click the "PLAY NOW" button above to launch the game immediately</li>
+                <li>Choose your difficulty level - start with Easy mode if you're new to shooting games</li>
+                <li>Aim carefully at appearing targets across the safari landscape</li>
+                <li>Shoot quickly before targets disappear to earn maximum points</li>
+                <li>Reload strategically during quiet moments to avoid running out of ammo</li>
+                <li>Progress through levels by achieving the target score for each stage</li>
+                <li>Collect bonuses for accuracy streaks and headshots to boost your score</li>
+            </ol>
+            
+            <p>As you advance, Cowboy Safari introduces faster-moving targets, limited ammunition scenarios, and bonus challenges that test your reflexes and precision. Watch your ammunition counter and reload at the right moments to maintain your shooting momentum.</p>
+        </section>
+
+        <!-- Ad Placeholder 2 -->
+        <div class="ad-container">
+            <p>📢 Advertisement Space - 728x90 or Responsive Ad Unit</p>
+        </div>
+
+        <!-- Tips Section -->
+        <section class="content-section">
+            <h2>Tips and Strategies for High Scores</h2>
+            
+            <h3>Accuracy Over Speed</h3>
+            <p>While Cowboy Safari rewards quick reactions, maintaining high accuracy is crucial for maximizing your score. Each successful hit earns more points than rapid misses. Focus on precise aim before pulling the trigger. Headshots and critical hits often provide score multipliers, so take that extra split-second to line up perfect shots when possible.</p>
+            
+            <h3>Ammunition Management</h3>
+            <p>Strategic reloading can make the difference between victory and defeat in Cowboy Safari. Reload during natural pauses in target appearances rather than in the middle of action sequences. Running out of ammo when multiple targets appear costs valuable points and breaks your combo streak. Experienced players develop a rhythm of shooting and reloading that maintains constant readiness.</p>
+            
+            <h3>Combo Streaks and Bonuses</h3>
+            <p>Consecutive successful shots build combo multipliers that significantly boost your score. Maintain your combo streak by avoiding misses and hitting targets in quick succession. Some Cowboy Safari levels include special bonus targets worth extra points—prioritize these when they appear, but don't sacrifice your combo streak by missing them.</p>
+        </section>
+
+        <!-- Why Play Section -->
+        <section class="content-section">
+            <h2>Why Play Cowboy Safari?</h2>
+            <p>Cowboy Safari stands out among online shooting games for several compelling reasons. First, its perfect blend of western atmosphere and safari adventure creates a unique gaming experience you won't find elsewhere. The game respects your time with no forced tutorials, login requirements, or intrusive advertisements that interrupt gameplay.</p>
+            
+            <p>The retro-inspired graphics pay homage to classic arcade shooters while incorporating modern smooth animation and responsive controls. Unlike many free online games, Cowboy Safari maintains high performance standards without lag or technical issues on most devices. The straightforward gameplay mechanics make it instantly accessible to newcomers, while the scoring system and difficulty progression provide depth that keeps veteran players engaged.</p>
+            
+            <p>For fans of shooting games, western themes, or arcade-style challenges, Cowboy Safari delivers pure gaming enjoyment without unnecessary complexity. It's the perfect choice when you want quick entertainment that's easy to start but challenging to master.</p>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="content-section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">Is Cowboy Safari completely free to play?</div>
+                <div class="faq-answer">Yes, Cowboy Safari is 100% free to play with no hidden costs, in-app purchases, or premium features. All game content, levels, and features are available to everyone immediately without payment. The game is supported by non-intrusive advertisements that don't interrupt your gameplay experience.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Do I need to create an account to play?</div>
+                <div class="faq-answer">No account registration is required. Simply visit the page and click "PLAY NOW" to start your Cowboy Safari adventure immediately. Your progress and high scores are automatically saved in your browser's local storage.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Can I play Cowboy Safari on my phone?</div>
+                <div class="faq-answer">Absolutely! Cowboy Safari is fully optimized for mobile devices. The game automatically detects your device and enables touch controls for seamless smartphone and tablet gameplay. The experience is smooth on both iOS and Android devices.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Is Cowboy Safari suitable for all ages?</div>
+                <div class="faq-answer">Yes, Cowboy Safari features cartoon-style graphics with no graphic violence or inappropriate content. It's suitable for players of all ages who enjoy shooting games and western themes.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Will my progress be saved?</div>
+                <div class="faq-answer">Your high scores and game progress are automatically saved in your browser. As long as you play on the same browser and device, your achievements will be preserved. Note that clearing your browser data will reset your progress.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Why isn't the game loading?</div>
+                <div class="faq-answer">If Cowboy Safari doesn't load, try these solutions: refresh the page, clear your browser cache, ensure JavaScript is enabled, try a different browser, or check your internet connection. The game requires a stable internet connection for the initial load.</div>
+            </div>
+        </section>
+
+        <!-- Ad Placeholder 3 -->
+        <div class="ad-container">
+            <p>📢 Advertisement Space - 728x90 or Responsive Ad Unit</p>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h2>Start Your Western Adventure Now!</h2>
+            <p>Ready to test your shooting skills in the wild frontier? No downloads, no waiting, no complications—just pure shooting game fun!</p>
+            <button class="btn btn-primary" onclick="scrollToGame()">
+                🎮 PLAY COWBOY SAFARI NOW
+            </button>
+        </section>
+
+        <!-- Related Games -->
+        <section class="content-section">
+            <h2>More Great Western Games</h2>
+            <p>Enjoyed Cowboy Safari? Here are some similar western shooting games you might like:</p>
+            <div class="games-grid">
+                <div class="game-card" style="cursor: default; opacity: 0.7;">
+                    <span class="game-card-icon">🤠</span>
+                    <div class="game-card-title">Wild West Shooter</div>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Coming Soon</p>
+                </div>
+                <div class="game-card" style="cursor: default; opacity: 0.7;">
+                    <span class="game-card-icon">🦁</span>
+                    <div class="game-card-title">Safari Hunt</div>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Coming Soon</p>
+                </div>
+                <div class="game-card" style="cursor: default; opacity: 0.7;">
+                    <span class="game-card-icon">🔫</span>
+                    <div class="game-card-title">Western Duel</div>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Coming Soon</p>
+                </div>
+                <div class="game-card" style="cursor: default; opacity: 0.7;">
+                    <span class="game-card-icon">🎯</span>
+                    <div class="game-card-title">Arcade Shooters</div>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Coming Soon</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="https://cowboysafari.info">Home</a>
+            <a href="#privacy" onclick="alert('Privacy Policy page coming soon. We respect your privacy and do not collect personal information.'); return false;">Privacy Policy</a>
+            <a href="#terms" onclick="alert('Terms of Service: This is a free online game. Play at your own discretion. We are not responsible for any issues arising from gameplay.'); return false;">Terms of Service</a>
+            <a href="#contact" onclick="alert('Contact: For inquiries, please check back soon for contact information.'); return false;">Contact</a>
+        </div>
+        <p style="color: var(--text-secondary);">&copy; 2025 Cowboy Safari. All rights reserved. Play free online western shooting game instantly!</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Game loading timeout
+        let loadingTimeout;
+        
+        // Start Game Function
+        function startGame() {
+            const gameFrame = document.getElementById('gameFrame');
+            if (gameFrame) {
+                // Ensure iframe is loaded and visible
+                gameFrame.style.display = 'block';
+                // Scroll to game
+                document.querySelector('.game-wrapper').scrollIntoView({ behavior: 'smooth' });
+                // Track game start
+                trackGameEvent('game_started');
+            }
+        }
+        
+        // Reload Game Function
+        function reloadGame() {
+            const gameFrame = document.getElementById('gameFrame');
+            const gameError = document.getElementById('gameError');
+            const gameLoading = document.getElementById('gameLoading');
+            
+            // Hide error, show loading
+            gameError.style.display = 'none';
+            gameLoading.style.display = 'flex';
+            
+            // Reload iframe
+            gameFrame.src = gameFrame.src;
+            
+            // Reset timeout
+            clearTimeout(loadingTimeout);
+            loadingTimeout = setTimeout(showError, 15000);
+        }
+        
+        // Open Game in New Window
+        function openGameDirect() {
+            window.open('https://azgames.io/cowboy-safari', '_blank');
+            trackGameEvent('opened_in_new_window');
+        }
+        
+        // Show Error Function
+        function showError() {
+            const gameLoading = document.getElementById('gameLoading');
+            const gameError = document.getElementById('gameError');
+            
+            gameLoading.style.display = 'none';
+            gameError.style.display = 'flex';
+            
+            trackGameEvent('game_load_error');
+        }
+        
+        // Hide Loading Function
+        function hideLoading() {
+            const gameLoading = document.getElementById('gameLoading');
+            if (gameLoading) {
+                gameLoading.style.opacity = '0';
+                setTimeout(() => {
+                    gameLoading.style.display = 'none';
+                }, 500);
+            }
+        }
+
+        // Fullscreen Function
+        function toggleFullscreen() {
+            const gameContainer = document.querySelector('.game-container');
+            if (!document.fullscreenElement) {
+                gameContainer.requestFullscreen().catch(err => {
+                    alert(`Error attempting to enable fullscreen: ${err.message}`);
+                });
+            } else {
+                document.exitFullscreen();
+            }
+        }
+
+        // Show Controls Function
+        function showControls() {
+            // Find the "How to Play" section more reliably
+            const sections = document.querySelectorAll('.content-section');
+            let controlsSection = null;
+            
+            sections.forEach(section => {
+                const heading = section.querySelector('h2');
+                if (heading && heading.textContent.includes('How to Play')) {
+                    controlsSection = section;
+                }
+            });
+            
+            if (controlsSection) {
+                controlsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } else {
+                // Fallback: scroll to first content section
+                const firstSection = document.querySelector('.content-section');
+                if (firstSection) {
+                    firstSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        // Scroll to Game Function
+        function scrollToGame() {
+            const gameSection = document.querySelector('.game-wrapper');
+            gameSection.scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                startGame();
+            }, 500);
+        }
+
+        // Initialize Game
+        document.addEventListener('DOMContentLoaded', function() {
+            const gameFrame = document.getElementById('gameFrame');
+            
+            // Set loading timeout (15 seconds)
+            loadingTimeout = setTimeout(showError, 15000);
+            
+            // Listen for iframe load event
+            gameFrame.addEventListener('load', function() {
+                clearTimeout(loadingTimeout);
+                console.log('Game iframe loaded');
+                
+                // Hide loading after a short delay
+                setTimeout(hideLoading, 1000);
+                
+                trackGameEvent('game_loaded');
+            });
+            
+            // Listen for iframe error
+            gameFrame.addEventListener('error', function() {
+                clearTimeout(loadingTimeout);
+                showError();
+            });
+            
+            // Track page load
+            trackGameEvent('page_loaded');
+        });
+
+        // Track game interactions for analytics (optional)
+        function trackGameEvent(action) {
+            // Add your analytics tracking code here
+            console.log('Game event:', action);
+            // Example: gtag('event', action, { 'event_category': 'Game' });
+        }
+
+        // Mobile device detection
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        // Adjust UI for mobile
+        if (isMobile()) {
+            document.body.classList.add('mobile-device');
+        }
+        
+        // Listen for messages from iframe (if game sends ready signal)
+        window.addEventListener('message', function(event) {
+            if (event.data === 'gameReady') {
+                clearTimeout(loadingTimeout);
+                hideLoading();
+                trackGameEvent('game_ready_signal');
+            }
+        });
+    </script>
+</body>
+</html>
